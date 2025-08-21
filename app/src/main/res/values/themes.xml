@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MySplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/purple_700</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/scalesplash</item>
+        <item name="postSplashScreenTheme">@style/Theme.Healthy</item>
+    </style>
+
+    <style name="Theme.Healthy" parent="Theme.AppCompat.Light.NoActionBar">
+
+    </style>
+
+</resources>
